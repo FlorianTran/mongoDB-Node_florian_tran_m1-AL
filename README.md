@@ -141,7 +141,7 @@ db.potions.updateOne({"name": "Invisibility"}, { $set: { "tryDate": new Date(202
 db.potions.updateMany({"name": "Invisibility"}, { $set: { "tryDate": new Date() }})
 db.potions.updateOne({"name": "Invisibility"}, { $set: { "ingredients": ["newt toes", 42, "laughter"], "category": ["tasty", "effective"] }})
 db.potions.updateOne({"name": "Invisibility"}, { $set: { "ratings": {"strength": 2, "flavor": 5} }})
-db.potions.updateOne({"name": "Invisibility"}, { $set: { "ratings.strength": 1 } }})
+db.potions.updateOne({"name": "Invisibility"}, { $set: { "ratings.strength": 1 } })
 db.potions.updateOne({"name": "Invisibility"}, { $inc: { "count": 1 }})
 ```
 Read valeurs imbriquées :  
