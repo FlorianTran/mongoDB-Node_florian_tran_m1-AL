@@ -15,3 +15,6 @@ services:
 
 ## pour se connecter dans le shell:
 # mongosh -u "mongodb" -p "mongodb"
+# faut importer les json dans le conteneur pour les import dans la db mongodb
+# mongoimport --db esgi --collection movies --file movies.json -u "mongodb" -p "mongodb" --authenticationDatabase=admin
+
