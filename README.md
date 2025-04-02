@@ -42,7 +42,8 @@ Before setting up the project, ensure you have the following installed:
 3. **Configure Environment Variables**  
    Create a `.env` file in the root directory and configure the necessary environment variables. Example:
    ```
-   MONGO_URI=mongodb://localhost:27017/movies
+   MONGO_URI=mongodb://localhost:27017/esgi
+   MONGO_URI=mongodb://mongodb:mongodb@localhost:27017/esgi?authSource=admin // si vous utilisez docker
    PORT=3000
    JWT_SECRET=your_secret_key
    COOKIE_NAME=jwt
