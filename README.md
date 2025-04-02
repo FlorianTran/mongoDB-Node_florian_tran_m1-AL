@@ -1,6 +1,6 @@
 # MongoDB Project
 
-This project is a MongoDB-based application designed to manage and interact with a movie database. It includes a Node.js backend with middleware for authentication, routes for handling API requests, and a database for storing movie data.
+This project is a MongoDB-based application designed to manage and interact with a potion database. It includes a Node.js backend with middleware for authentication, routes for handling API requests, and a database for storing potion data.
 
 ## Author
 - **Name**: Florian Tran  
@@ -10,7 +10,7 @@ This project is a MongoDB-based application designed to manage and interact with
 
 ## Features
 - Authentication middleware for secure access.
-- RESTful API routes for managing movies.
+- RESTful API routes for managing potions.
 - MongoDB database integration.
 - Docker support for easy deployment.
 
@@ -92,8 +92,6 @@ This project includes Swagger API documentation for all available endpoints.
 - `app.js`: Main application logic.
 - `auth.middleware.js`: Middleware for authentication.
 - `server.js`: Entry point for the server.
-- `movies.json`: Sample movie data.
-- `db/`: MongoDB database files.
 - `models/`: Database models.
 - `routes/`: API route handlers.
 

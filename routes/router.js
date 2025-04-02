@@ -1,6 +1,6 @@
 import express from 'express';
-import Potion from '../models/potion.model.js';
 import authMiddleware from '../auth.middleware.js';
+import Potion from '../models/potion.model.js';
 
 const router = express.Router();
 
@@ -301,7 +301,7 @@ router.get(
         { $group: { _id: '$categories' } },
         { $count: 'distinctCategories' },
       ]);
-      res.json(result[0] || { distinctCategories: 0 });
+      res.json(result.length > 0 ? result[0] : { distinctCategories: 0 });
     } catch (err) {
       res.status(500).json({ error: err.message });
     }
@@ -423,7 +423,7 @@ router.get(
             ratio: {
               $cond: [
                 { $eq: ['$ratings.flavor', 0] },
-                null,
+                0,
                 { $divide: ['$ratings.strength', '$ratings.flavor'] },
               ],
             },
@@ -520,7 +520,7 @@ router.get('/analytics/search', authMiddleware, async (req, res) => {
     }
     pipeline.push({ $group: groupStage });
     const result = await Potion.aggregate(pipeline);
-    res.json(result);
+    res.json(result.length > 0 ? result : []);
   } catch (err) {
     res.status(500).json({ error: err.message });
   }
